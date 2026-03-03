@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Mystery Box – Second Layer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: radial-gradient(circle at top, #020617 0, #020617 40%, #000 100%);
+      color: #e5e7eb;
+    }
+    header {
+      padding: 18px;
+      text-align: center;
+      border-bottom: 1px solid #1f2937;
+      background: #020617;
+    }
+    header a {
+      color: #9ca3af;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    header a:hover {
+      color: #e5e7eb;
+    }
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 16px 50px;
+    }
+    .box {
+      background: rgba(15, 23, 42, 0.96);
+      border-radius: 16px;
+      border: 1px solid #1f2937;
+      padding: 22px 20px 24px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+    .meta {
+      font-size: 12px;
+      color: #9ca3af;
+      margin-bottom: 16px;
+    }
+    p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #d1d5db;
+    }
+    .secret {
+      margin-top: 16px;
+      padding: 14px 14px 16px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid #4b5563;
+      font-size: 14px;
+    }
+    .secret strong {
+      color: #f97316;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .next {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid #1f2937;
+      font-size: 14px;
+    }
+    .next button {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .next button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">THE MYSTERY BOX</a>
+  </header>
+
+  <div class="page">
+    <div class="box">
+      <h1>The Second Layer</h1>
+      <div class="meta">Chapter 2 · You weren’t supposed to get this far.</div>
+
+      <p>
+        The lid finally lifts, but only a few inches. Inside, you don’t see objects. You see scenes — moments that
+        feel like they belong to you, but haven’t happened yet.
+      </p>
+
+      <p>
+        A voice, closer now, says: <em>“Most people stop at the riddle. You paid to see more. So I’ll show you more.”</em>
+      </p>
+
+      <div class="secret">
+        <strong>Secret #1</strong>
+        The box doesn’t predict the future. It predicts <em>what you’ll regret not doing</em>. Every time you open it,
+        it shows you a version of your life where you walked away from something important.
+      </div>
+
+      <p style="margin-top:16px;">
+        Today, it shows you a door you didn’t knock on. A message you didn’t send. A risk you didn’t take.
+        The scene fades before you can see how it ends.
+      </p>
+
+      <div class="next">
+        <p>
+          The box has more layers. Some are stories. Some are choices. Some are questions that don’t feel like questions.
+          If you come back, it will remember you.
+        </p>
+        <button onclick="goDeeper()">Return to the box and see what it shows you next</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function goDeeper() {
+      // For now, send them back to the first mystery page.
+      // Later you can chain more paid chapters (mystery-3.html, etc.).
+      window.location.href = "mystery-1.html";
+    }
+  </script>
+</body>
+</html>
